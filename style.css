@@ -67,3 +67,17 @@ img {
     padding: 1rem;
     border-radius: 1rem;
 }
+
+.reset-game {
+    margin-top: 4rem;
+}
+
+#reset-btn {
+    cursor: pointer;
+    background-color: #081b31;
+    color: #fff;
+    font-size: 1.5rem;
+    display: inline;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
