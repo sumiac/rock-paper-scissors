@@ -1,0 +1,1 @@
+This is Rock paper scissors game. Enjoy!
